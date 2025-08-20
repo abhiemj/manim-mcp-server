@@ -1,4 +1,5 @@
 # Manim MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/abhiemj/manim-mcp-server)](https://archestra.ai/mcp-catalog/abhiemj__manim-mcp-server)
 
 ![Manim MCP Demo](Demo-manim-mcp.gif)
 
