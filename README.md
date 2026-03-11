@@ -1,5 +1,7 @@
 # Manim MCP Server
 
+[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE.txt) [![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/abhiemj/manim-mcp-server.json)](https://mcpampel.com/repo/abhiemj/manim-mcp-server)
+
 ![Manim MCP Demo](Demo-manim-mcp.gif)
 
 
