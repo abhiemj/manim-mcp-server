@@ -3,6 +3,10 @@
 ![Manim MCP Demo](Demo-manim-mcp.gif)
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/abhiemj-manim-mcp-server).
+
 ## Overview
 
 This is an MCP (Model Context Protocol) server that executes Manim animation code and returns the generated video. It allows users to send Manim scripts and receive the rendered animation.
