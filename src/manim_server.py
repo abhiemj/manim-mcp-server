@@ -2,9 +2,9 @@ import subprocess
 import tempfile
 import os
 import shutil
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-mcp = FastMCP()
+mcp = MCPServer()
 
 # Get Manim executable path from environment variables or assume it's in the system PATH
 MANIM_EXECUTABLE = os.getenv("MANIM_EXECUTABLE", "manim")   #MANIM_PATH "/Users/[Your_username]/anaconda3/envs/manim2/Scripts/manim.exe"
